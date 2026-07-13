@@ -53,7 +53,7 @@ I bring the domain judgment, the hardware on the bench, and the taste for what's
 <details>
 <summary><b>⛰️ Geospatial intelligence</b> — mineral discovery, terrain, 1,300+ capabilities</summary>
 
-- **Goldilocks** — zero-dep mineral-prospectivity engine with a 166-tool MCP surface + CLI.
+- **Goldilocks-** — zero-dep mineral-prospectivity engine with a 166-tool MCP surface + CLI.
 - **bedrock** — no_std geospatial-intelligence framework; 1,300+ composable capabilities, no `crates.io`, compiles for a laptop, an STM32 handheld, *or* a field Jetson.
 </details>
 
@@ -62,7 +62,7 @@ I bring the domain judgment, the hardware on the bench, and the taste for what's
 
 - **telluric_genesis** + **telluric_simulation** — zero-dep PCB synthesis, signal-integrity, and an EDA sandbox with Altium/Zuken parity.
 - **pixel** — capability-driven Rust + React Native SDK for the Pixel 9 Pro, including on-device ML on the Tensor TPU.
-- **osint-toolchain** + **telluric-net** + **nx-proxy-server** — self-contained OSINT primitives, a hand-rolled trading net stack (rustls + SPKI pinning), and fleet egress.
+- **osint-toolchain** + **telluric-net** + **nx-proxy-server** + **telluric-physics** — self-contained OSINT primitives, a hand-rolled trading net stack (rustls + SPKI pinning), fleet egress, and deterministic physics kernels.
 - **telluric_current** — a Norse-mythic, AI-native text MMORPG with NPCs that actually remember you — and the monorepo most of the above was cleanly mined out of.
 </details>
 
